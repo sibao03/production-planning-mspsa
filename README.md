@@ -23,8 +23,8 @@ thesis-simulation/
 | Notebook | MSPSA configuration |
 | --- | --- |
 | [`MSPSA_Main.ipynb`](company_case/MSPSA_Main.ipynb) | Perturbation averaging, 2,000 iterations |
-| [`MSPSA_Main_same_pert.ipynb`](company_case/MSPSA_Main_same_pert.ipynb) | Replication averaging with a shared perturbation, 2,000 iterations |
-| [`Main_same_pert_4000.ipynb`](company_case/Main_same_pert_4000.ipynb) | Replication averaging with a shared perturbation, 4,000 iterations |
+| [`MSPSA_Main_same_pert.ipynb`](company_case/MSPSA_Main_same_pert.ipynb) | Replication averaging with the same perturbation seed, 2,000 iterations |
+| [`Main_same_pert_4000.ipynb`](company_case/Main_same_pert_4000.ipynb) | Replication averaging with the same perturbation seed, 4,000 iterations |
 
 ## Running the company case
 
