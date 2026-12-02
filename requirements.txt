@@ -1,0 +1,6 @@
+prodsys==1.2.0
+numpy==1.26.4
+pandas==3.0.5
+scipy==1.17.1
+openpyxl==3.1.5
+matplotlib
