@@ -1,4 +1,4 @@
-# thesis-simulation
+# Production Planning MSPSA
 
 This repository accompanies Si Bao’s thesis. It contains the simulation code and MSPSA experiment notebooks for a company production-scheduling case and a three-stage production-line benchmark.
 
