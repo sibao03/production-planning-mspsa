@@ -39,7 +39,6 @@ The company-case notebooks evaluate production-scheduling decisions under a hard
 | Notebook | MSPSA configuration |
 | --- | --- |
 | [`MSPSA_Main.ipynb`](company_case/MSPSA_Main.ipynb) | Perturbation averaging, 2,000 iterations + 4,000 iterations |
-|
 
 ## Running the notebooks
 
