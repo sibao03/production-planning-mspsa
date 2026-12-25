@@ -15,9 +15,7 @@ thesis-simulation/
 │   └── tpmax_des.py
 └── company_case/
     ├── FactoryDataInput1.xlsx
-    ├── MSPSA_Main.ipynb
-    ├── MSPSA_Main_same_pert.ipynb
-    ├── Main_same_pert_4000.ipynb
+    ├── MSPSA_Main_2+4.ipynb
     └── helper_module/
 ```
 
@@ -40,9 +38,8 @@ The company-case notebooks evaluate production-scheduling decisions under a hard
 
 | Notebook | MSPSA configuration |
 | --- | --- |
-| [`MSPSA_Main.ipynb`](company_case/MSPSA_Main.ipynb) | Perturbation averaging, 2,000 iterations |
-| [`MSPSA_Main_same_pert.ipynb`](company_case/MSPSA_Main_same_pert.ipynb) | Replication averaging with a shared perturbation, 2,000 iterations |
-| [`Main_same_pert_4000.ipynb`](company_case/Main_same_pert_4000.ipynb) | Replication averaging with a shared perturbation, 4,000 iterations |
+| [`MSPSA_Main.ipynb`](company_case/MSPSA_Main.ipynb) | Perturbation averaging, 2,000 iterations + 4,000 iterations |
+|
 
 ## Running the notebooks
 
